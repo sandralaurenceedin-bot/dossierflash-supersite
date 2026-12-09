@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DossierFlash — Choose your pack</title>
+<meta name="description" content="DossierFlash — Choose your pack. CV Flash, Application Pack, Study Pack, Mercuriale PRO. Pay by Orange Money or MTN Mobile Money.">
+<style>
+  :root{
+    --navy:#0a2246; --blue:#155eef; --blue-light:#3b82f6;
+    --emerald:#0c7156; --emerald-dark:#0f5341;
+    --orange:#ea7428; --gold:#f6c445;
+    --bg:#f4f8f6; --white:#ffffff; --ink:#52665e;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:'Hind',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif; background:var(--bg); color:var(--navy); line-height:1.55;}
+  h1,h2,h3,.btn{font-family:'Khand','Hind',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;}
+  a{color:var(--blue);}
+  .wrap{max-width:640px; margin:0 auto; padding:0 16px 48px;}
+
+  /* Language toggle: hidden until JS sets body[data-lang]; no-JS shows all three languages */
+  body[data-lang="en"] .lang-fr, body[data-lang="en"] .lang-es{display:none;}
+  body[data-lang="fr"] .lang-en, body[data-lang="fr"] .lang-es{display:none;}
+  body[data-lang="es"] .lang-en, body[data-lang="es"] .lang-fr{display:none;}
+
+  .lang-switch{display:flex; justify-content:center; gap:8px; padding:16px 0 4px;}
+  .lang-switch button{font-family:'Khand',sans-serif; font-size:15px; font-weight:700; letter-spacing:.04em;
+    padding:8px 18px; border-radius:999px; border:2px solid var(--blue); background:var(--white); color:var(--blue); cursor:pointer;}
+  .lang-switch button[aria-pressed="true"]{background:var(--blue); color:var(--white);}
+
+  header{text-align:center; padding:12px 0 8px;}
+  .wordmark{font-family:'Khand',sans-serif; font-size:30px; font-weight:700; color:var(--navy); letter-spacing:.02em;}
+  .wordmark span{color:var(--orange);}
+  .tagline{font-size:15px; color:var(--ink); margin-top:2px;}
+  h1{font-size:28px; line-height:1.2; margin:18px 0 6px; color:var(--navy);}
+  .subtitle{font-size:16px; color:var(--ink); max-width:520px; margin:0 auto;}
+  .pay-note{display:inline-block; margin-top:14px; background:var(--white); border:1px solid #d8e4de;
+    border-radius:999px; padding:7px 16px; font-size:14px; font-weight:700; color:var(--emerald-dark);}
+
+  .cards{display:flex; flex-direction:column; gap:16px; margin-top:22px;}
+  .card{background:var(--white); border:1px solid #d8e4de; border-radius:16px; padding:20px 20px 22px;
+    box-shadow:0 2px 10px rgba(10,34,70,.06);}
+  .card h2{font-size:22px; line-height:1.25; color:var(--navy);}
+  .card h2 .alt{font-size:16px; color:var(--ink); font-weight:400;}
+  .card .includes{font-size:15px; color:var(--ink); margin:8px 0 4px;}
+  .card .delivery{font-size:14px; color:var(--emerald-dark); font-weight:700; margin-bottom:12px;}
+  .price{font-family:'Khand',sans-serif; font-size:24px; font-weight:700; color:var(--navy); margin-bottom:4px;}
+  .price .equiv{font-size:16px; font-weight:400; color:var(--ink);}
+  .btn{display:block; text-align:center; text-decoration:none; background:var(--orange); color:var(--white);
+    font-size:18px; font-weight:700; letter-spacing:.02em; padding:13px 18px; border-radius:12px; margin-top:12px;}
+  .btn:hover{background:#d9651a;}
+  .btn small{display:block; font-size:13px; font-weight:400; opacity:.95; margin-top:2px;}
+
+  .how{margin-top:26px; background:var(--navy); color:var(--white); border-radius:16px; padding:20px;}
+  .how h2{font-size:20px; color:var(--gold); margin-bottom:10px;}
+  .how ol{list-style:none; counter-reset:step;}
+  .how li{counter-increment:step; font-size:15px; padding:6px 0 6px 38px; position:relative;}
+  .how li::before{content:counter(step); position:absolute; left:0; top:6px; width:26px; height:26px;
+    border-radius:50%; background:var(--orange); color:var(--white); font-family:'Khand',sans-serif;
+    font-weight:700; text-align:center; line-height:26px; font-size:15px;}
+
+  .rates{margin-top:18px; font-size:13px; color:var(--ink); text-align:center;}
+  footer{margin-top:22px; text-align:center; font-size:14px; color:var(--ink);}
+  footer a{color:var(--blue); font-weight:700; text-decoration:none;}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PP5G6GQT94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PP5G6GQT94');
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="lang-switch" aria-label="Language / Langue / Idioma">
+    <button type="button" data-set-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-set-lang="fr" aria-pressed="false">Français</button>
+    <button type="button" data-set-lang="es" aria-pressed="false">Español</button>
+  </nav>
+
+  <header>
+    <div class="wordmark">Dossier<span>Flash</span></div>
+    <p class="tagline lang-en">Study, work &amp; trade in Africa</p>
+    <p class="tagline lang-fr">Études, travail &amp; commerce en Afrique</p>
+    <p class="tagline lang-es">Estudios, trabajo y comercio en África</p>
+    <h1>
+      <span class="lang-en">Choose your pack</span>
+      <span class="lang-fr">Choisis ton pack</span>
+      <span class="lang-es">Elige tu pack</span>
+    </h1>
+    <p class="subtitle">
+      <span class="lang-en">One tap takes you straight to payment. No account, no store, no waiting room.</span>
+      <span class="lang-fr">Un clic te mène directement au paiement. Pas de compte, pas de boutique, pas de salle d’attente.</span>
+      <span class="lang-es">Un clic te lleva directo al pago. Sin cuenta, sin tienda, sin esperas.</span>
+    </p>
+    <p class="pay-note">
+      <span class="lang-en">Pay by Orange Money or MTN Mobile Money</span>
+      <span class="lang-fr">Payez par Orange Money ou MTN Mobile Money</span>
+      <span class="lang-es">Pague con Orange Money o MTN Mobile Money</span>
+    </p>
+  </header>
+
+  <main class="cards">
+
+    <!-- 1 — CV Flash -->
+    <section class="card" id="cv-flash">
+      <h2>CV Flash</h2>
+      <p class="includes">
+        <span class="lang-en">Professional CV that passes recruiter filters + cover letter.</span>
+        <span class="lang-fr">CV professionnel qui passe les filtres des recruteurs + lettre de motivation.</span>
+        <span class="lang-es">CV profesional que supera los filtros de los reclutadores + carta de motivación.</span>
+      </p>
+      <p class="delivery">
+        <span class="lang-en">Delivered in under 2 hours.</span>
+        <span class="lang-fr">Livré en moins de 2 heures.</span>
+        <span class="lang-es">Entregado en menos de 2 horas.</span>
+      </p>
+      <p class="price">2,500 FCFA <span class="equiv">· ≈ $4.13 · €3.81</span></p>
+      <a class="btn" href="https://pay.fapshi.com/09436120">
+        <span class="lang-en">Order CV Flash — Pay now<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-fr">Commander CV Flash — Payer<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-es">Pedir CV Flash — Pagar ahora<small>Orange Money / MTN Mobile Money</small></span>
+      </a>
+    </section>
+
+    <!-- 2 — Application Pack -->
+    <section class="card" id="application-pack">
+      <h2>Pack Candidature Pro <span class="alt">(Application Pack)</span></h2>
+      <p class="includes">
+        <span class="lang-en">ATS CV + tailored cover letter + optimised LinkedIn profile.</span>
+        <span class="lang-fr">CV ATS + lettre de motivation sur mesure + profil LinkedIn optimisé.</span>
+        <span class="lang-es">CV ATS + carta de motivación a medida + perfil de LinkedIn optimizado.</span>
+      </p>
+      <p class="delivery">
+        <span class="lang-en">Delivered in under 2 hours.</span>
+        <span class="lang-fr">Livré en moins de 2 heures.</span>
+        <span class="lang-es">Entregado en menos de 2 horas.</span>
+      </p>
+      <p class="price">6,000 FCFA <span class="equiv">· ≈ $9.90 · €9.15</span></p>
+      <a class="btn" href="https://pay.fapshi.com/74337728">
+        <span class="lang-en">Order Application Pack — Pay now<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-fr">Commander Application Pack — Payer<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-es">Pedir Application Pack — Pagar ahora<small>Orange Money / MTN Mobile Money</small></span>
+      </a>
+    </section>
+
+    <!-- 3 — Study Pack -->
+    <section class="card" id="study-pack">
+      <h2>Pack Campus France &amp; International <span class="alt">(Study Pack)</span></h2>
+      <p class="includes">
+        <span class="lang-en">A complete study-abroad file: academic CV, complete study plan, 2 revisions — followed through to the end.</span>
+        <span class="lang-fr">Un dossier complet pour étudier à l’étranger : CV académique, plan d’études complet, 2 révisions — suivi jusqu’au bout.</span>
+        <span class="lang-es">Un expediente completo para estudiar en el extranjero: CV académico, plan de estudios completo, 2 revisiones — acompañado hasta el final.</span>
+      </p>
+      <p class="delivery">
+        <span class="lang-en">Turnaround confirmed with you when you order.</span>
+        <span class="lang-fr">Délai confirmé avec vous au moment de la commande.</span>
+        <span class="lang-es">Plazo confirmado con usted al hacer el pedido.</span>
+      </p>
+      <p class="price">15,000 FCFA <span class="equiv">· ≈ $24.75 · €22.87</span></p>
+      <a class="btn" href="https://pay.fapshi.com/75300173">
+        <span class="lang-en">Order Study Pack — Pay now<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-fr">Commander Study Pack — Payer<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-es">Pedir Study Pack — Pagar ahora<small>Orange Money / MTN Mobile Money</small></span>
+      </a>
+    </section>
+
+    <!-- 4 — Mercuriale PRO -->
+    <section class="card" id="mercuriale-pro">
+      <h2>Mercuriale PRO</h2>
+      <p class="includes">
+        <span class="lang-en">The weekly price report — dated prices, market by market, so you compare like an importer: same product, same point, same date.</span>
+        <span class="lang-fr">Le rapport hebdomadaire des prix — des prix datés, marché par marché, pour comparer comme un importateur : même produit, même point, même date.</span>
+        <span class="lang-es">El informe semanal de precios — precios fechados, mercado por mercado, para comparar como un importador: mismo producto, mismo punto, misma fecha.</span>
+      </p>
+      <p class="delivery">
+        <span class="lang-en">New report every week.</span>
+        <span class="lang-fr">Nouveau rapport chaque semaine.</span>
+        <span class="lang-es">Nuevo informe cada semana.</span>
+      </p>
+      <p class="price">2,000 FCFA <span class="equiv">/ week · ≈ $3.30 · €3.05</span></p>
+      <a class="btn" href="https://pay.fapshi.com/12301724">
+        <span class="lang-en">Get Mercuriale PRO — Pay now<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-fr">Obtenir Mercuriale PRO — Payer<small>Orange Money / MTN Mobile Money</small></span>
+        <span class="lang-es">Obtener Mercuriale PRO — Pagar ahora<small>Orange Money / MTN Mobile Money</small></span>
+      </a>
+    </section>
+
+  </main>
+
+  <section class="how">
+    <h2>
+      <span class="lang-en">How it works</span>
+      <span class="lang-fr">Comment ça marche</span>
+      <span class="lang-es">Cómo funciona</span>
+    </h2>
+    <ol>
+      <li>
+        <span class="lang-en">Choose your pack above.</span>
+        <span class="lang-fr">Choisis ton pack ci-dessus.</span>
+        <span class="lang-es">Elige tu pack arriba.</span>
+      </li>
+      <li>
+        <span class="lang-en">Pay by Orange Money or MTN Mobile Money — enter your name, email and phone. No delivery address needed.</span>
+        <span class="lang-fr">Payez par Orange Money ou MTN Mobile Money — entrez votre nom, votre e-mail et votre téléphone. Aucune adresse de livraison nécessaire.</span>
+        <span class="lang-es">Pague con Orange Money o MTN Mobile Money — escriba su nombre, correo y teléfono. No se necesita dirección de entrega.</span>
+      </li>
+      <li>
+        <span class="lang-en">Send your documents and we deliver after payment.</span>
+        <span class="lang-fr">Envoyez vos documents et nous livrons après le paiement.</span>
+        <span class="lang-es">Envíe sus documentos y entregamos después del pago.</span>
+      </li>
+    </ol>
+  </section>
+
+  <p class="rates">
+    <span class="lang-en">Prices in FCFA — you always pay the FCFA price. 1 EUR = 655.957 FCFA (fixed parity). 1 USD ≈ 606 FCFA (4 Dec 2026). USD is approximate.</span>
+    <span class="lang-fr">Prix en FCFA — vous payez toujours le prix en FCFA. 1 EUR = 655,957 FCFA (parité fixe). 1 USD ≈ 606 FCFA (4 déc. 2026). Le montant en USD est approximatif.</span>
+    <span class="lang-es">Precios en FCFA — siempre paga el precio en FCFA. 1 EUR = 655,957 FCFA (paridad fija). 1 USD ≈ 606 FCFA (4 dic. 2026). El monto en USD es aproximado.</span>
+  </p>
+
+  <footer>
+    <span class="lang-en">DossierFlash — more at</span>
+    <span class="lang-fr">DossierFlash — plus sur</span>
+    <span class="lang-es">DossierFlash — más en</span>
+    <a href="https://www.dossierflash.com">www.dossierflash.com</a>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-set-lang]');
+  function setLang(lang){
+    document.body.setAttribute('data-lang', lang);
+    document.documentElement.setAttribute('lang', lang);
+    buttons.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === lang ? 'true' : 'false'); });
+  }
+  buttons.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-set-lang')); }); });
+  setLang('en'); /* Default EN: the discovery audience on Instagram/TikTok is majority US/Diaspora (Short #27: US 84%). FR/ES one tap away. */
+})();
+</script>
+</body>
+</html>

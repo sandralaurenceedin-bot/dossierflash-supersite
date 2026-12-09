@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DossierFlash — Choose your pack | Choisissez votre pack | Elige tu pack</title>
+<meta name="description" content="DossierFlash packs: Mercuriale PRO 2,000 FCFA/week, CV Flash 2,500 FCFA, Pack Candidature 6,000 FCFA, Pack Études 15,000 FCFA. Pay by Orange Money / MTN MoMo.">
+<style>
+  :root{
+    --navy:#0a2246; --blue:#155eef; --emerald:#0c7156;
+    --orange:#ea7428; --gold:#f6c445; --white:#ffffff; --ink:#12233d; --muted:#5b6b82; --line:#dfe6ef;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f7fb;color:var(--ink)}
+  header{background:var(--navy);color:var(--white);padding:28px 20px 22px;text-align:center}
+  header .brand{font-size:26px;font-weight:800;letter-spacing:.5px}
+  header .brand span{color:var(--gold)}
+  header p{margin:8px auto 0;max-width:640px;font-size:15px;line-height:1.55;color:#d7e2f2}
+  .langbar{display:flex;justify-content:center;gap:8px;padding:14px 12px 0}
+  .langbar button{border:2px solid var(--navy);background:var(--white);color:var(--navy);font-weight:700;
+    padding:8px 16px;border-radius:999px;cursor:pointer;font-size:14px}
+  .langbar button.active{background:var(--navy);color:var(--white)}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 40px}
+  .card{background:var(--white);border:1px solid var(--line);border-left:6px solid var(--blue);
+    border-radius:14px;padding:20px 20px 18px;margin:16px 0;box-shadow:0 2px 10px rgba(10,34,70,.07)}
+  .card.top{border-left-color:var(--emerald)}
+  .card h2{margin:0 0 4px;font-size:21px;color:var(--navy)}
+  .price{font-size:19px;font-weight:800;color:var(--navy);margin:6px 0 2px}
+  .price .equiv{font-size:14px;font-weight:600;color:var(--muted)}
+  .card p.desc{margin:8px 0 14px;font-size:15px;line-height:1.55;color:#33465f}
+  .btn{display:inline-block;background:var(--orange);color:var(--white);font-weight:800;text-decoration:none;
+    padding:13px 26px;border-radius:999px;font-size:16px}
+  .btn:hover{background:#d3651d}
+  .btn.secondary{background:var(--emerald)}
+  .tag{display:inline-block;background:#eaf3ff;color:var(--blue);font-size:12px;font-weight:700;
+    padding:4px 10px;border-radius:999px;margin-bottom:8px}
+  .tag.green{background:#e2f4ee;color:var(--emerald)}
+  .site{text-align:center;margin-top:26px}
+  .site a{color:var(--blue);font-weight:700;font-size:17px}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 34px;text-align:center;color:var(--muted);font-size:13.5px;line-height:1.6}
+  footer a{color:var(--blue)}
+  [data-lang]{display:none}
+  [data-lang].show{display:block}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-PP5G6GQT94"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-PP5G6GQT94');
+</script>
+</head>
+<body>
+<header>
+  <div class="brand">DOSSIER<span>FLASH</span></div>
+  <p data-lang="en" class="show">Choose your pack — pay securely by Orange Money or MTN MoMo. Prices in FCFA; euro and dollar equivalents are indicative only.</p>
+  <p data-lang="fr">Choisissez votre pack — payez en sécurité par Orange Money ou MTN MoMo. Prix en FCFA ; les équivalents en euros et en dollars sont indicatifs.</p>
+  <p data-lang="es">Elige tu pack — paga de forma segura con Orange Money o MTN MoMo. Precios en FCFA; los equivalentes en euros y dólares son indicativos.</p>
+</header>
+
+<div class="langbar" role="group" aria-label="Language / Langue / Idioma">
+  <button type="button" data-setlang="fr" class="active">Français</button>
+  <button type="button" data-setlang="en">English</button>
+  <button type="button" data-setlang="es">Español</button>
+</div>
+
+<main>
+  <!-- 1 — MERCURIALE PRO -->
+  <section class="card top">
+    <span class="tag green show" data-lang="en">WEEKLY · BEST FOR TRADERS</span>
+    <span class="tag green" data-lang="fr">HEBDOMADAIRE · POUR LES COMMERÇANTS</span>
+    <span class="tag green" data-lang="es">SEMANAL · PARA COMERCIANTES</span>
+    <h2>Mercuriale PRO</h2>
+    <div class="price">2 000 FCFA <span class="equiv">/ <span data-lang="en" class="show">week</span><span data-lang="fr">semaine</span><span data-lang="es">semana</span> · €3.05 · ≈ $3.30</span></div>
+    <p class="desc show" data-lang="en">The verified weekly price report — dated prices, market by market. Never overpay again.</p>
+    <p class="desc" data-lang="fr">Le rapport hebdomadaire des prix vérifiés — des prix datés, marché par marché. Ne payez plus jamais trop cher.</p>
+    <p class="desc" data-lang="es">El informe semanal de precios verificados — precios fechados, mercado por mercado. No pagues nunca más de más.</p>
+    <a class="btn show" href="https://pay.fapshi.com/12301724" data-lang="en">Pay now — 2,000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/12301724" data-lang="fr">Payer — 2 000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/12301724" data-lang="es">Pagar — 2 000 FCFA</a>
+  </section>
+
+  <!-- 2 — CV FLASH -->
+  <section class="card">
+    <span class="tag show" data-lang="en">FASTEST · UNDER 2 HOURS</span>
+    <span class="tag" data-lang="fr">LE PLUS RAPIDE · MOINS DE 2 HEURES</span>
+    <span class="tag" data-lang="es">EL MÁS RÁPIDO · MENOS DE 2 HORAS</span>
+    <h2>CV Flash</h2>
+    <div class="price">2 500 FCFA <span class="equiv">· €3.81 · ≈ $4.13</span></div>
+    <p class="desc show" data-lang="en">CV + cover letter, ready in under 2 hours.</p>
+    <p class="desc" data-lang="fr">CV + lettre de motivation, prêts en moins de 2 heures.</p>
+    <p class="desc" data-lang="es">CV + carta de motivación, listos en menos de 2 horas.</p>
+    <a class="btn show" href="https://pay.fapshi.com/09436120" data-lang="en">Pay now — 2,500 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/09436120" data-lang="fr">Payer — 2 500 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/09436120" data-lang="es">Pagar — 2 500 FCFA</a>
+  </section>
+
+  <!-- 3 — PACK CANDIDATURE / APPLICATION PACK -->
+  <section class="card">
+    <span class="tag show" data-lang="en">COMPLETE FILE · UNDER 2 HOURS</span>
+    <span class="tag" data-lang="fr">DOSSIER COMPLET · MOINS DE 2 HEURES</span>
+    <span class="tag" data-lang="es">EXPEDIENTE COMPLETO · MENOS DE 2 HORAS</span>
+    <h2 data-lang="en" class="show">Application Pack</h2>
+    <h2 data-lang="fr">Pack Candidature</h2>
+    <h2 data-lang="es">Pack Candidature</h2>
+    <div class="price">6 000 FCFA <span class="equiv">· €9.15 · ≈ $9.90</span></div>
+    <p class="desc show" data-lang="en">ATS CV + tailored cover letter + optimised LinkedIn, ready in under 2 hours.</p>
+    <p class="desc" data-lang="fr">CV ATS + lettre de motivation sur mesure + LinkedIn optimisé, prêts en moins de 2 heures.</p>
+    <p class="desc" data-lang="es">CV ATS + carta de motivación a medida + LinkedIn optimizado, listos en menos de 2 horas.</p>
+    <a class="btn show" href="https://pay.fapshi.com/74337728" data-lang="en">Pay now — 6,000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/74337728" data-lang="fr">Payer — 6 000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/74337728" data-lang="es">Pagar — 6 000 FCFA</a>
+  </section>
+
+  <!-- 4 — PACK ÉTUDES / STUDY PACK -->
+  <section class="card">
+    <span class="tag show" data-lang="en">STUDY ABROAD · 2 REVISIONS</span>
+    <span class="tag" data-lang="fr">ÉTUDES À L'ÉTRANGER · 2 RÉVISIONS</span>
+    <span class="tag" data-lang="es">ESTUDIOS EN EL EXTRANJERO · 2 REVISIONES</span>
+    <h2 data-lang="en" class="show">Study Pack</h2>
+    <h2 data-lang="fr">Pack Études</h2>
+    <h2 data-lang="es">Pack Études</h2>
+    <div class="price">15 000 FCFA <span class="equiv">· €22.87 · ≈ $24.75</span></div>
+    <p class="desc show" data-lang="en">Academic CV + complete study plan + 2 revisions. Your study-abroad file, done properly.</p>
+    <p class="desc" data-lang="fr">CV académique + projet d'études complet + 2 révisions. Votre dossier d'études à l'étranger, bien fait.</p>
+    <p class="desc" data-lang="es">CV académico + proyecto de estudios completo + 2 revisiones. Tu expediente de estudios en el extranjero, bien hecho.</p>
+    <a class="btn show" href="https://pay.fapshi.com/75300173" data-lang="en">Pay now — 15,000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/75300173" data-lang="fr">Payer — 15 000 FCFA</a>
+    <a class="btn" href="https://pay.fapshi.com/75300173" data-lang="es">Pagar — 15 000 FCFA</a>
+  </section>
+
+  <div class="site">
+    <a href="https://www.dossierflash.com">www.dossierflash.com</a>
+    <p data-lang="en" class="show" style="color:var(--muted);font-size:14px">Free verified deadline calendar, scholarships and African market prices.</p>
+    <p data-lang="fr" style="color:var(--muted);font-size:14px">Calendrier vérifié gratuit, bourses d'études et prix des marchés africains.</p>
+    <p data-lang="es" style="color:var(--muted);font-size:14px">Calendario verificado gratuito, becas y precios de los mercados africanos.</p>
+  </div>
+</main>
+
+<footer>
+  <p data-lang="en" class="show">Payment: Orange Money / MTN MoMo, FCFA only. After payment, your order is delivered by hand. Prices: 1 EUR = 655.957 FCFA (fixed peg); 1 USD ≈ 606 FCFA (4 Dec 2026 rate — indicative only, the buyer always pays the FCFA price).</p>
+  <p data-lang="fr">Paiement : Orange Money / MTN MoMo, FCFA uniquement. Après le paiement, votre commande est livrée à la main. Prix : 1 EUR = 655,957 FCFA (taux fixe) ; 1 USD ≈ 606 FCFA (taux du 4 déc. 2026 — indicatif, l'acheteur paie toujours le prix en FCFA).</p>
+  <p data-lang="es">Pago: Orange Money / MTN MoMo, solo FCFA. Tras el pago, tu pedido se entrega a mano. Precios: 1 EUR = 655,957 FCFA (tipo fijo); 1 USD ≈ 606 FCFA (tipo del 4 dic. 2026 — indicativo, el comprador siempre paga el precio en FCFA).</p>
+  <p>© DossierFlash — <a href="https://www.dossierflash.com">www.dossierflash.com</a></p>
+</footer>
+
+<script>
+  // Language switcher: FR default (core audience), EN / ES on tap. No external dependencies.
+  function setLang(l){
+    document.querySelectorAll('[data-lang]').forEach(function(el){
+      el.classList.toggle('show', el.getAttribute('data-lang')===l);
+    });
+    document.querySelectorAll('[data-setlang]').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-setlang')===l);
+    });
+    document.documentElement.lang = l;
+  }
+  document.querySelectorAll('[data-setlang]').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.getAttribute('data-setlang')); });
+  });
+  setLang('fr');
+</script>
+</body>
+</html>
